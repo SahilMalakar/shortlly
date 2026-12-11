@@ -1,0 +1,95 @@
+@use "../abstracts/variables" as *;
+
+.legal-container {
+  padding: 3rem 2rem 5rem;
+  flex: 1;
+}
+
+.legal {
+  max-width: 80rem;
+  margin: 0 auto;
+
+  h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  h2 {
+    text-align: left;
+    font-size: 1.9rem;
+    font-weight: 700;
+    margin-top: 2.8rem;
+    margin-bottom: 1rem;
+  }
+
+  h3 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-top: 1.4rem;
+    margin-bottom: 0.8rem;
+  }
+
+  p,
+  li {
+    font-size: 1.5rem;
+    margin-bottom: 1.2rem;
+  }
+
+  ul,
+  ol {
+    padding-left: 2rem;
+  }
+
+  code {
+    font-family: monospace;
+    font-size: 1.35rem;
+    padding: 0.1rem 0.5rem;
+    background-color: #f2f4f7;
+    border-radius: 0.4rem;
+  }
+
+  pre {
+    margin: 0 0 1.4rem;
+    padding: 1.2rem 1.4rem;
+    background-color: #1e2235;
+    border-radius: 0.8rem;
+    overflow-x: auto;
+
+    code {
+      padding: 0;
+      background: none;
+      color: #e6e9f2;
+    }
+  }
+
+  table {
+    width: 100%;
+    margin-bottom: 1.4rem;
+    border-collapse: collapse;
+    font-size: 1.4rem;
+
+    th,
+    td {
+      padding: 0.8rem;
+      border-bottom: 1px solid #e8ecef;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 1.25rem;
+      color: #888;
+    }
+  }
+
+  a {
+    border-bottom: 1px solid rgba($color-blue, 0.4);
+  }
+
+  &__updated {
+    color: #888;
+    font-size: 1.4rem;
+    margin-bottom: 3rem;
+  }
+}

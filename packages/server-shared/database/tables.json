@@ -1,0 +1,37 @@
+{
+  "drop": [
+    "views",
+    "digit_codes",
+    "ultra_codes",
+    "urls",
+    "link_type_enum",
+    "usernames",
+    "sessions",
+    "rate_limits",
+    "email_rate_limits",
+    "login_rate_limits",
+    "email_codes",
+    "tokens",
+    "payments",
+    "ai_audit_log",
+    "api_keys",
+    "users"
+  ],
+  "create": [
+    "users",
+    "api_keys",
+    "ai_audit_log",
+    "tokens",
+    "payments",
+    "email_codes",
+    "email_rate_limits",
+    "login_rate_limits",
+    "sessions",
+    "urls",
+    "ultra_codes",
+    "digit_codes",
+    "views",
+    "usernames",
+    "rate_limits"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "@Shortly/server",
+  "version": "1.0.0",
+  "description": "URL Shortner Application",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "seed": "./env.sh tsx ./src/database/seed.ts",
+    "test": "./env.sh DB_DATABASE=Shortly_test NODE_ENV=test SKIP_EMAIL=true PADDLE_API_URL=http://127.0.0.1:2090 mocha",
+    "eval": "./env.sh DB_DATABASE=Shortly_test NODE_ENV=test SKIP_EMAIL=true PADDLE_API_URL=http://127.0.0.1:2090 DOMAIN=https://Shortly.pro tsx evals/run.ts",
+    "eval:compare": "tsx evals/compare.ts",
+    "dev": "./env.sh tsx watch ./src/index.ts",
+    "dev-inspect": "./env.sh tsx --inspect ./src/index.ts",
+    "janitor": "./env.sh tsx ./src/janitor/index.ts",
+    "build": "rm -rf ./dist && tsc -p .",
+    "start": "./env.sh node ./dist/index.js",
+    "cluster-dev": "./env.sh tsx ./src/cluster.ts",
+    "prod": "./env.sh pm2 start ecosystem.config.cjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@aws-sdk/client-ses": "^3.1042.0",
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "@types/qrcode": "^1.5.5",
+    "@Shortly/common": "1.0.0",
+    "cluster-key-slot": "^1.1.2",
+    "compression": "^1.7.4",
+    "cpeak": "2.11.0",
+    "helmet": "^8.1.0",
+    "ioredis": "^5.10.1",
+    "isbot": "5.2.2",
+    "maxmind": "5.0.7",
+    "pg": "^8.16.3",
+    "qrcode": "^1.5.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/compression": "^1.8.1",
+    "@types/mocha": "^10.0.10",
+    "@types/mysql": "^2.15.27",
+    "@types/node": "^24.5.1",
+    "@types/pg": "^8.15.5",
+    "@types/supertest": "^6.0.3",
+    "mocha": "^11.7.2",
+    "supertest": "^4.0.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
